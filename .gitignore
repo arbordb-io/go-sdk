@@ -1,0 +1,9 @@
+.claude/
+*.out
+*.test
+*.prof
+coverage.*
+cover.out
+.DS_Store
+.idea/
+.vscode/
