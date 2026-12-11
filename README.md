@@ -12,11 +12,11 @@ and an id) with their features, then:
 ## Install
 
 ```sh
-go get github.com/apextinc/arbordb-go-sdk
+go get github.com/arbordb-io/go-sdk
 ```
 
 ```go
-import arbor "github.com/apextinc/arbordb-go-sdk"
+import arbor "github.com/arbordb-io/go-sdk"
 ```
 
 ## Example
@@ -30,7 +30,7 @@ import (
 	"log"
 	"os"
 
-	arbor "github.com/apextinc/arbordb-go-sdk"
+	arbor "github.com/arbordb-io/go-sdk"
 )
 
 func main() {
@@ -129,7 +129,7 @@ compare it only via MinGeneration.
 ## Documentation
 
 Guides and concepts: [docs.arbordb.io](https://docs.arbordb.io). API reference:
-[pkg.go.dev/github.com/apextinc/arbordb-go-sdk](https://pkg.go.dev/github.com/apextinc/arbordb-go-sdk).
+[pkg.go.dev/github.com/arbordb-io/go-sdk](https://pkg.go.dev/github.com/arbordb-io/go-sdk).
 
 ## License
 

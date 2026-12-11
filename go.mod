@@ -1,3 +1,3 @@
-module github.com/apextinc/arbordb-go-sdk
+module github.com/arbordb-io/go-sdk
 
 go 1.26
